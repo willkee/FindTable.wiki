@@ -18,7 +18,7 @@
 ## 3. Reservations
 * A logged in user may make a new reservation at an existing restaurant
 * A logged in user may view any reservations they have made
-* !!!TBD!!! Allow update of reservation?
+* A logged in user who made a reservation may change their reservation date/time
 * A logged in user may choose to cancel their reservation
 
 ## 4. Ratings / Reviews
@@ -33,5 +33,7 @@
 * A logged in user may choose to remove a restaurant from their favorite list
 
 ## 6. BONUS: Discover / Explore
+* Any user may explore different restaurants by neighborhood, cuisine, or restaurant services
 
 ## 7. BONUS: Reward Points for Bookings / Usage of Site
+* A user may accumulate reward points for making a booking and using the website
