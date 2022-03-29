@@ -1,4 +1,3 @@
-# DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT 
 ## 1. User Authentication
 * A user may sign up for a new account on FindTable
 * A user may log in to an existing account, and log out of their existing account
