@@ -26,8 +26,8 @@
 | img_url      | varchar(2048) | not null              |
 | menu_url     | varchar(2048) | not null              |
 | max_capacity | integer       | not null              |
-| hours_open   | time          | not null              |
-| hours_closed | time          | not null              |
+| hour_open   | time          | not null              |
+| hour_closed | time          | not null              |
 | phone_number | varchar(10)   | not null              |
 | website      | varchar(2048) |                       |
 | location     | varchar(255)  | not null              |
