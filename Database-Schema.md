@@ -1,6 +1,6 @@
 [Database Schema](https://dbdiagram.io/d/6243865abed61838732107ce)
 
-![Database Schema](https://github.com/willkee/FindTable/blob/main/app/static/images/database-schema-3-29-22-version3.png)
+![Database Schema](https://github.com/willkee/FindTable/blob/main/app/static/images/database-schema-version4.png)
 
 ## users
 
@@ -17,25 +17,23 @@
 
 ## restaurants
 
-
-| column name  | data type     | details               |
-|--------------|---------------|-----------------------|
-| id           | integer       | not null, primary key |
-| name         | varchar(255)  | not null              |
-| price        | integer       | not null              |
-| img_url      | varchar(2048) | not null              |
-| menu_url     | varchar(2048) | not null              |
-| max_capacity | integer       | not null              |
-| hour_open   | time          | not null              |
-| hour_closed | time          | not null              |
-| phone_number | varchar(10)   | not null              |
-| website      | varchar(2048) |                       |
-| location     | varchar(255)  | not null              |
-| accessible   | boolean       | default: False        |
-| takeout      | boolean       | default: False        |
-| delivery     | boolean       | default: False        |
-| created_at   | timestamp     | not null              |
-| updated_at   | timestamp     | not null              |
+| column name    | data type     | details               |
+|----------------|---------------|-----------------------|
+| id             | integer       | not null, primary key |
+| name           | varchar(255)  | not null              |
+| price_rating   | integer       | not null              |
+| img_url        | varchar(2048) | not null              |
+| menu_url       | varchar(2048) | not null              |
+| max_capacity   | integer       | not null              |
+| hour_open      | time          | not null              |
+| hour_closed    | time          | not null              |
+| phone_number   | varchar(10)   | not null              |
+| website        | varchar(2048) |                       |
+| street_address | varchar(255)  | not null              |
+| borough        | varchar(30)   | not null              |
+| accessible     | boolean       | default: False        |
+| created_at     | timestamp     | not null              |
+| updated_at     | timestamp     | not null              |
 
 ## reservations
 
@@ -85,6 +83,8 @@
 |-------------|-------------|-----------------------|
 | id          | integer     | not null, primary key |
 | type        | varchar(50) | not null              |
+| created_at  | timestamp   | not null              |
+| updated_at  | timestamp   | not null              |
 
 ## restaurant_cuisines
 
@@ -103,4 +103,6 @@
 |-------------|-------------|-----------------------|
 | id          | integer     | not null, primary key |
 | type        | varchar(50) | not null              |
+| created_at  | timestamp   | not null              |
+| updated_at  | timestamp   | not null              |
 
