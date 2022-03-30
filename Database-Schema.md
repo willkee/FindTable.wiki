@@ -64,14 +64,14 @@
 | updated_at    | timestamp | not null              |
 
 
-## restaurant_setting
+## restaurant_settings
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | restaurant_id | integer   | not null, primary key |
 | setting_id    | integer   | not null, primary key |
 
-## setting
+## settings
 
 | column name | data type   | details               |
 |-------------|-------------|-----------------------|
