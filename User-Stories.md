@@ -1,4 +1,5 @@
-
+# **Index**
+[Restaurants](https://github.com/willkee/FindTable/wiki/User-Stories#:~:text=or%20/login%20page.-,Restaurants,-Create%20a%20restaurant)
 
 
 
