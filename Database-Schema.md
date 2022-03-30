@@ -1,6 +1,6 @@
 [Database Schema](https://dbdiagram.io/d/6243865abed61838732107ce)
 
-![Database Schema](https://github.com/willkee/FindTable/blob/main/app/static/images/database-schema-version4.png)
+![Database Schema](https://github.com/willkee/FindTable/blob/main/app/static/images/database-schema-version5.png)
 
 ## users
 
@@ -12,6 +12,7 @@
 | email           | varchar(255)  | not null, unique      |
 | age             | integer       | not null              |
 | hashed_password | binary string | not null              |
+| business_owner  | boolean       | default: False        |
 | created_at      | timestamp     | not null              |
 | updated_at      | timestamp     | not null              |
 
