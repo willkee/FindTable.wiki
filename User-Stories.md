@@ -50,7 +50,7 @@ As a logged out user:
 > * I expect to be redirected to the /welcome or /login page.
 
 
-# Restaurants
+# Restaurants `[Return to Top](https://github.com/willkee/FindTable/wiki/User-Stories#:~:text=Insights-,User%20Stories,-Edit)`
 ## Create a restaurant listing
 #### As a logged in user:
 > * I want to create a new restaurant listing with all its details in a form.
