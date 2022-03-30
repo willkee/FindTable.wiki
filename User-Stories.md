@@ -58,7 +58,7 @@ As a logged out user:
 #### When I submit:
 > * I expect to be redirected to the new listing
 #### When I'm creating a new listing:
-> * I expect to be able to detail the kind of cuisine the restaurant is
+> * I expect to be able to detail the kind of cuisine the restaurant serves
 > * I expect to be able to provide information regarding the restaurant's hours, location, contact information, and other related details.
 
 ## Read Restaurant Listings
@@ -67,21 +67,20 @@ As a logged out user:
 > * I expect to be able to see reviews for each of those restaurants
 #### When I'm on the restaurant listings page:
 > * I expect to view all restaurants with key details and a rating in a succinct container.
-> * I expect to be able to search for a restaurant according to the suggested search variables. (i.e. cuisine, location, or name)
+> * I expect to be able to search for a restaurant according to the suggested search variables. (i.e. cuisine or name)
 #### When I search for a restaurant:
-> * I expect to see a list of restaurants that match the searched term.
-#### When I search for a specific restaurant:
-> * I expect to be redirected to the specific restaurant's page.
-#### When I am logged in as a user:
-> * I expect to see a list of restaurants that I own and can make changes.
+> * I expect to see a list of restaurants that match what I searched
+#### When I am logged in and am a business owner:
+> * When I'm on my profile page I can see an option to view my owned restaurants
+
 
 ## Update a Restaurant Listing
-#### When I am logged in as a user:
+#### When I am logged in as the owner of a restaurant:
 > * I want to edit any restaurant listings I own by clicking an edit button.
 > * I expect to be taken to a form page identical to creating a new restaurant listing pre-populated with the previous values.
 
 ## Delete a Restaurant Listing
-#### When I am logged in as a user:
+#### When I am logged in as the owner of a restaurant:
 > * I want to be able to delete my restaurant listings
 
 # Reservations - [Return to Top](https://github.com/willkee/FindTable/wiki/User-Stories#)
@@ -101,14 +100,15 @@ As a logged out user:
 #### As a logged in user:
 > * I want to be able to update a reservation for a specific restaurant
 > * When I'm on my profile page I expect my current reservations to be displayed if I click on the reservations tab
+> * I can see a calendar link in the navigation bar to easily modify an existing reservation
 > * When a current reservation is displayed I expect to be able to click 'modify' to display the reservation edit modal and upon submitting, the reservation will be updated
 
 ## Delete Reservation
 #### As a logged in user:
 > * I want to be able to delete a reservation for a specific restaurant
+> * I can see a calendar link in the navigation bar to easily delete an existing reservation
 > * When I'm on my profile page I expect my current reservations to be displayed if I click on the 'reservations' tab
 > * When a current reservation is displayed I expect to be able to click 'delete' to display the reservation edit modal and upon submitting, the reservation will be deleted
-
 
 
 # Ratings & Reviews - [Return to Top](https://github.com/willkee/FindTable/wiki/User-Stories#)
