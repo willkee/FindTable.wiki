@@ -1,6 +1,6 @@
 [Database Schema](https://dbdiagram.io/d/6243865abed61838732107ce)
 
-![Database Schema](https://github.com/willkee/FindTable/blob/main/app/static/images/database-schema-version5.png)
+![Database Schema](https://github.com/willkee/FindTable/blob/main/app/static/images/database-schema-version6.png)
 
 ## users
 
@@ -61,6 +61,19 @@
 | restaurant_id | integer   | not null, foreign key |
 | stars         | integer   | not null              |
 | review        | text      | not null              |
+| created_at    | timestamp | not null              |
+| updated_at    | timestamp | not null              |
+
+* user_id references users table
+* restaurant_id references restaurants table
+
+## favorites
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| user_id       | integer   | not null, foreign key |
+| restaurant_id | integer   | not null, foreign key |
 | created_at    | timestamp | not null              |
 | updated_at    | timestamp | not null              |
 
