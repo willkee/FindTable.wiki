@@ -79,7 +79,7 @@ As a logged out user:
 ## Create Reservation
 #### As a logged in user:
 * I want to be able to create a reservation for a specific restaurant
-  * When I click on an avaiable time slot:
+  * When I click on an available time slot:
     * I expect the reservation form modal to appear
    * When the create reservation modal is displayed:
     * I expect to be able to be able to fill out the necessary form data and click submit to create the reservation
@@ -93,7 +93,7 @@ As a logged out user:
     * I expect to see all available time slots for a specific restaurant
 
 ## Update Reservation
-#### As a loggeed in user:
+#### As a logged in user:
 * I want to be able to update a reservation for a specific restaurant
   * When I'm on my profile page:
     * I expect my current reservations to be displayed if I click on the reservations tab
@@ -102,7 +102,7 @@ As a logged out user:
       * Upon submitting, the reservation will be updated
 
 ## Delete Reservation
-#### As a loggeed in user:
+#### As a logged in user:
 * I want to be able to delete a reservation for a specific restaurant
   * When I'm on my profile page:
     * I expect my current reservations to be displayed if I click on the reservations tab
