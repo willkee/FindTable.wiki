@@ -6,7 +6,7 @@
 > * I want to do everything a normal user can do.
 > * I do not expect to be able to change demo-user account settings.
 
-## Non-user
+## Non-User
 #### As an unregistered user:
 > * I want to be able to explore FindTable without having to create an account.
 > * I want to search for restaurants by cuisine or name.
@@ -23,7 +23,7 @@
 > * I would like the website to display errors and keep all input except for the password and confirmed password.
 > * I want to see why my input failed and I do not want to enter in information again.
 
-## Log in
+## Log In
 As a logged out user:
 > * I want to be able to log in to the website via a log-in form.
 #### When I'm on the /login page:
@@ -51,7 +51,7 @@ As a logged out user:
 > * I expect to be able to detail the kind of cuisine the restaurant is
 > * I expect to be able to provide information regarding the restaurant's hours, location, contact information, and other related details.
 
-## Read restaurant listings
+## Read Restaurant Listings
 #### Regardless of being logged in:
 > * I expect to be able to view all restaurant listings available
 > * I expect to be able to see reviews for each of those restaurants
@@ -65,12 +65,12 @@ As a logged out user:
 #### When I am logged in as a user:
 > * I expect to see a list of restaurants that I own and can make changes to.
 
-## Update a restaurant listing
+## Update a Restaurant Listing
 #### When I am logged in as a user:
 > * I want to edit any restaurant listings I own by clicking an edit button.
 > * I expect to be taken to a form page identical to creating a new restaurant listing pre-populated with the previous values.
 
-## Delete a restaurant listing
+## Delete a Restaurant Listing
 #### When I am logged in as a user:
 > * I want to be able to delete my restaurant listings
 
@@ -81,7 +81,7 @@ As a logged out user:
 > * When I click on an available time slot I expect the reservation form modal to appear
 > * When the create reservation modal is displayed I expect to be able to be able to fill out the necessary form data and click submit to create the reservation
 
-## View Reservations
+## Read Reservations
 #### As a logged in or logged out user:
 > * I want to be able to view open reservation time slots for a specific restaurant
 > * When I am on the home page or discover/explore page I expect to see the nearest 3 available time slots for a specific restaurant
@@ -109,7 +109,7 @@ As a logged out user:
 #### As an unregistered user:
 > * I expect to be prompted to sign in if I would like to leave a review for a restaurant
 
-## Read ratings and reviews
+## Read Ratings and Reviews
 #### As a logged in user:
 > * I want to be able to see my previous reviews and which restaurant they belong to
 > * I expect to see all the other reviews for the restaurant I am also leaving a review on
@@ -117,29 +117,29 @@ As a logged out user:
 #### As an unregistered user:
 > * I want to be able to see all the reviews of a restaurant
 
-## Update ratings and reviews
+## Update Ratings and Reviews
 #### As a logged in user:
 > * I expect there to be an edit button attached to any review that belongs to me
 > * I expect to be taken to a form that pre-populates previous review I left, but does not allow me to edit it, but add an update if I have revisited the restaurant.
 > * I want to be able to change my rating of the restaurant.
 
-## Delete ratings and reviews
+## Delete Ratings and Reviews
 #### As a logged in user:
 > * I expect there to be a delete button to remove the review I have left.
 > * I expect my previous review to be removed and replaced with a 'redacted' review box.
 
 
 # Favorites
-## Adding to favorites
+## Adding to Favorites
 #### As a logged in user:
 > * I expect to see a 'heart' icon on a restaurant's page which indicates the ability to be added to a 'favorites' list.
 #### As an unregistered user:
 > * I expect to be directed to the sign in page if I try to add a favorite.
 
-## Viewing favorites
+## Viewing Favorites
 #### As a logged in user:
 > * I expect to see a list of my favorite restaurants that I have chosen to add
 
-## Deleting favorites
+## Deleting Favorites
 #### As a logged in user:
 > * I want to be able to delete a favorited restaurant from either the restaurant's page itself by clicking the 'heart' again or clicking the delete button in the favorites list.
