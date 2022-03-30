@@ -73,7 +73,7 @@ As a logged out user:
 #### When I search for a specific restaurant:
 > * I expect to be redirected to the specific restaurant's page.
 #### When I am logged in as a user:
-> * I expect to see a list of restaurants that I own and can make changes to.
+> * I expect to see a list of restaurants that I own and can make changes.
 
 ## Update a Restaurant Listing
 #### When I am logged in as a user:
@@ -84,7 +84,7 @@ As a logged out user:
 #### When I am logged in as a user:
 > * I want to be able to delete my restaurant listings
 
-# Reservations - [Return to Top](https://github.com/willkee/FindTable/wiki/User-Stories#:~:text=Insights-,User%20Stories,-Edit)
+# Reservations - [Return to Top](https://github.com/willkee/FindTable/wiki/User-Stories#)
 ## Create Reservation
 #### As a logged in user:
 > * I want to be able to create a reservation for a specific restaurant
@@ -111,7 +111,7 @@ As a logged out user:
 
 
 
-# Ratings & Reviews - [Return to Top](https://github.com/willkee/FindTable/wiki/User-Stories#:~:text=Insights-,User%20Stories,-Edit)
+# Ratings & Reviews - [Return to Top](https://github.com/willkee/FindTable/wiki/User-Stories#)
 ## Create a rating and review
 #### As a logged in user:
 > * I want to be able to leave a rating with a review of a restaurant that I have had a reservation at
@@ -139,7 +139,7 @@ As a logged out user:
 > * I expect my previous review to be removed and replaced with a 'redacted' review box.
 
 
-# Favorites - [Return to Top](https://github.com/willkee/FindTable/wiki/User-Stories#:~:text=Insights-,User%20Stories,-Edit)
+# Favorites - [Return to Top](https://github.com/willkee/FindTable/wiki/User-Stories#)
 ## Adding to Favorites
 #### As a logged in user:
 > * I expect to see a 'heart' icon on a restaurant's page which indicates the ability to be added to a 'favorites' list.
