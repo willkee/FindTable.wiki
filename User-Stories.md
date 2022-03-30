@@ -128,3 +128,18 @@ As a logged out user:
 > * I expect there to be a delete button to remove the review I have left.
 > * I expect my previous review to be removed and replaced with a 'redacted' review box.
 
+
+# Favorites
+## Adding to favorites
+#### As a logged in user:
+> * I expect to see a 'heart' icon on a restaurant's page which indicates the ability to be added to a 'favorites' list.
+#### As an unregistered user:
+> * I expect to be directed to the sign in page if I try to add a favorite.
+
+## Viewing favorites
+#### As a logged in user:
+> * I expect to see a list of my favorite restaurants that I have chosen to add
+
+## Deleting favorites
+#### As a logged in user:
+> * I want to be able to delete a favorited restaurant from either the restaurant's page itself by clicking the 'heart' again or clicking the delete button in the favorites list.
