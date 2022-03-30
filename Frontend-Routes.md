@@ -1,5 +1,6 @@
 ## Home
-* The home page with display the list of all restaurants which can be filtered by cuisine or setting.
+* Pre-bonus: The home page should just render the `/restaurants` template.
+* After bonus (discover/explore): The home page will display a list of restaurants that are geographically close to the user.
   * `/`
 
 ## Search
@@ -7,7 +8,8 @@
   * `/search`
 
 ## Restaurants
-* A logged in user can view the details of each restaurant on its own page.
+* A logged in user can view the list of all the restaurants and details of each restaurant on its own page.
+  * `/restaurants`
   * `/restaurants/:id`
 
 ## Reservations
