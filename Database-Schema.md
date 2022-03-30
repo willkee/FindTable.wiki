@@ -1,6 +1,6 @@
 [Database Schema](https://dbdiagram.io/d/6243865abed61838732107ce)
 
-![Database Schema](https://github.com/willkee/FindTable/blob/main/app/static/images/database-schema-3-29-22-version2.png)
+![Database Schema](https://github.com/willkee/FindTable/blob/main/app/static/images/database-schema-3-29-22-version3.png)
 
 ## users
 
@@ -42,34 +42,42 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| user_id       | integer   | not null              |
-| restaurant_id | integer   | not null              |
+| user_id       | integer   | not null, foreign key |
+| restaurant_id | integer   | not null, foreign key |
 | people        | integer   | not null              |
 | date          | date      | not null              |
 | time          | time      | not null              |
 | created_at    | timestamp | not null              |
 | updated_at    | timestamp | not null              |
 
-## reviews
+* user_id references users table
+* restaurant_id references restaurants table
 
+## reviews
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| user_id       | integer   | not null              |
-| restaurant_id | integer   | not null              |
+| user_id       | integer   | not null, foreign key |
+| restaurant_id | integer   | not null, foreign key |
 | stars         | integer   | not null              |
 | review        | text      | not null              |
 | created_at    | timestamp | not null              |
 | updated_at    | timestamp | not null              |
 
+* user_id references users table
+* restaurant_id references restaurants table
 
 ## restaurant_settings
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
-| restaurant_id | integer   | not null, primary key |
-| setting_id    | integer   | not null, primary key |
+| restaurant_id | integer   | not null, foreign key |
+| setting_id    | integer   | not null, foreign key |
+
+* Join Table:
+  * restaurant_id references restaurants table
+  * setting_id references settings table
 
 ## settings
 
@@ -78,12 +86,16 @@
 | id          | integer     | not null, primary key |
 | type        | varchar(50) | not null              |
 
-## restaurant_cuisine
+## restaurant_cuisines
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
-| restaurant_id | integer   | not null, primary key |
-| cuisine_id    | integer   | not null, primary key |
+| restaurant_id | integer   | not null, foreign key |
+| cuisine_id    | integer   | not null, foreign key |
+
+* Join Table:
+  * restaurant_id references restaurants table
+  * cuisine_id references settings table
 
 ## cuisines
 
