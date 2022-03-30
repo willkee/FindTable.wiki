@@ -1,6 +1,6 @@
 [Database Schema](https://dbdiagram.io/d/6243865abed61838732107ce)
 
-![Database Schema](https://github.com/willkee/FindTable/blob/main/app/static/images/database-schema-3-29-22.png)
+![Database Schema](https://github.com/willkee/FindTable/blob/main/app/static/images/database-schema-3-29-22-version2.png)
 
 ## users
 
@@ -63,37 +63,32 @@
 | created_at    | timestamp | not null              |
 | updated_at    | timestamp | not null              |
 
-## setting
+
+## restaurant_setting
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
-| id            | integer   | not null, primary key |
-| restaurant_id | integer   | not null              |
-| casual        | boolean   | default: False        |
-| fine_dining   | boolean   | default: False        |
-| food_court    | boolean   | default: False        |
-| outdoor       | boolean   | default: False        |
-| fast_food     | boolean   | default: False        |
-| created_at    | timestamp | not null              |
-| updated_at    | timestamp | not null              |
+| restaurant_id | integer   | not null, primary key |
+| setting_id    | integer   | not null, primary key |
+
+## setting
+
+| column name | data type   | details               |
+|-------------|-------------|-----------------------|
+| id          | integer     | not null, primary key |
+| type        | varchar(50) | not null              |
+
+## restaurant_cuisine
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| restaurant_id | integer   | not null, primary key |
+| cuisine_id    | integer   | not null, primary key |
 
 ## cuisines
 
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| id            | integer   | not null, primary key |
-| restaurant_id | integer   | not null              |
-| african       | boolean   | default: False        |
-| american      | boolean   | default: False        |
-| asian         | boolean   | default: False        |
-| european      | boolean   | default: False        |
-| fusion        | boolean   | default: False        |
-| mediterranean | boolean   | default: False        |
-| halal         | boolean   | default: False        |
-| indian        | boolean   | default: False        |
-| kosher        | boolean   | default: False        |
-| mexican       | boolean   | default: False        |
-| middle_east   | boolean   | default: False        |
-| thai          | boolean   | default: False        |
-| vegan         | boolean   | default: False        |
+| column name | data type   | details               |
+|-------------|-------------|-----------------------|
+| id          | integer     | not null, primary key |
+| type        | varchar(50) | not null              |
 
