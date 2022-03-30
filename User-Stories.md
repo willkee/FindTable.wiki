@@ -1,14 +1,14 @@
 # User Authentication
-#### As an unregistered user:
-> * I want to be able to explore FindTable without having to create an account.
-> * I want to search for restaurants by cuisine or name.
-> * I want to see restaurants.
 ## Demo
 #### As a demo user:
 > * I want to skip authentication at the click of a button.
 > * I expect to find a demo user button in both the log in and sign up forms.
 > * I want to do everything a normal user can do.
 > * I do not expect to be able to change demo-user account settings.
+#### As an unregistered user:
+> * I want to be able to explore FindTable without having to create an account.
+> * I want to search for restaurants by cuisine or name.
+> * I want to see restaurants.
 
 ## Sign Up
 #### As a new user:
