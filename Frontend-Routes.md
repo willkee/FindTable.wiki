@@ -1,9 +1,12 @@
+## Home
+* The home page with display the list of all restaurants which can be filtered by cuisine or setting.
+  * `/`
+
 ## Restaurants
-* A logged in user can view restaurants, create restaurants, update restaurants details for restaurants they have created, and delete restaurants they have created without causing a refresh/redirect.
-  * `/restaurants`
+* A logged in user can view the details of each restaurant on its own page.
   * `/restaurants/:id`
 
 ## Restaurant Reservations
-* A logged in user can create a reservation, update the reservation, and delete the reservation without causing a refresh/redirect
+* A logged in user can view a list of their reservations, and see the details of each reservation.
   * `/reservations`
   * `/reservations/:id`
