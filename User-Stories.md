@@ -1,8 +1,8 @@
 # **Index**
-[User Authentication](https://github.com/willkee/FindTable/wiki/User-Stories#:~:text=Restaurants-,User%20Authentication,-Demo)
-[Restaurants](https://github.com/willkee/FindTable/wiki/User-Stories#:~:text=or%20/login%20page.-,Restaurants,-Create%20a%20restaurant)
-[Ratings & Reviews](https://github.com/willkee/FindTable/wiki/User-Stories#:~:text=will%20be%20deleted-,Ratings%20%26%20Reviews,-Create%20a%20rating)
-[Favorites](https://github.com/willkee/FindTable/wiki/User-Stories#:~:text=redacted%27%20review%20box.-,Favorites,-Adding%20to%20Favorites)
+* [User Authentication](https://github.com/willkee/FindTable/wiki/User-Stories#:~:text=Restaurants-,User%20Authentication,-Demo)
+* [Restaurants](https://github.com/willkee/FindTable/wiki/User-Stories#:~:text=or%20/login%20page.-,Restaurants,-Create%20a%20restaurant)
+* [Ratings & Reviews](https://github.com/willkee/FindTable/wiki/User-Stories#:~:text=will%20be%20deleted-,Ratings%20%26%20Reviews,-Create%20a%20rating)
+* [Favorites](https://github.com/willkee/FindTable/wiki/User-Stories#:~:text=redacted%27%20review%20box.-,Favorites,-Adding%20to%20Favorites)
 
 
 
