@@ -37,3 +37,37 @@ As a logged out user:
 #### While on any page of the site:
 > * I expect to find a log out option in the user icon dropdown menu within the navigation bar.
 > * I expect to be redirected to the /welcome or /login page.
+
+
+# Restaurants
+## Create a restaurant listing
+#### As a logged in user:
+> * I want to create a new restaurant listing with all its details in a form.
+#### When I submit:
+> * I expect to be redirected to the new listing
+#### When I'm creating a new listing:
+> * I expect to be able to detail the kind of cuisine the restaurant is
+> * I expect to be able to provide information regarding the restaurant's hours, location, contact information, and other related details.
+
+## Read restaurant listings
+#### Regardless of being logged in:
+> * I expect to be able to view all restaurant listings available
+> * I expect to be able to see reviews for each of those restaurants
+#### When I'm on the restaurant listings page:
+> * I expect to view all restaurants with key details and a rating in a succinct container.
+> * I expect to be able to search for a restaurant according to the suggested search variables. (i.e. cuisine, location, or name)
+#### When I search for a restaurant:
+> * I expect to see a list of restaurants that match the searched term.
+#### When I search for a specific restaurant:
+> * I expect to be redirected to the specific restaurant's page.
+#### When I am logged in as a user:
+> * I expect to see a list of restaurants that I own and can make changes to.
+
+## Update a restaurant listing
+#### When I am logged in as a user:
+> * I want to edit any restaurant listings I own by clicking an edit button.
+> * I expect to be taken to a form page identical to creating a new restaurant listing pre-populated with the previous values.
+
+## Delete a restaurant listing
+#### When I am logged in as a user:
+> * I want to be able to delete my restaurant listings
