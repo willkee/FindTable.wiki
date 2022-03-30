@@ -75,37 +75,56 @@ As a logged out user:
 > * I want to be able to delete my restaurant listings
 
 # Reservations
-
 ## Create Reservation
 #### As a logged in user:
-* I want to be able to create a reservation for a specific restaurant
-  * When I click on an available time slot:
-    * I expect the reservation form modal to appear
-   * When the create reservation modal is displayed:
-    * I expect to be able to be able to fill out the necessary form data and click submit to create the reservation
+> * I want to be able to create a reservation for a specific restaurant
+> * When I click on an available time slot I expect the reservation form modal to appear
+> * When the create reservation modal is displayed I expect to be able to be able to fill out the necessary form data and click submit to create the reservation
 
 ## View Reservations
 #### As a logged in or logged out user:
-* I want to be able to view open reservation time slots for a specific restaurant
-  * When I am on the home page or discover/explore page:
-    * I expect to see the nearest 3 available time slots for a specific restaurant
-  * When I am on a specific restaurant's page:
-    * I expect to see all available time slots for a specific restaurant
+> * I want to be able to view open reservation time slots for a specific restaurant
+> * When I am on the home page or discover/explore page I expect to see the nearest 3 available time slots for a specific restaurant
+> * When I am on a specific restaurant's page I expect to see all available time slots for a specific restaurant
 
 ## Update Reservation
 #### As a logged in user:
-* I want to be able to update a reservation for a specific restaurant
-  * When I'm on my profile page:
-    * I expect my current reservations to be displayed if I click on the reservations tab
-    * When a current reservation is displayed:
-      * I expect to be able to click modify to display the reservation edit modal
-      * Upon submitting, the reservation will be updated
+> * I want to be able to update a reservation for a specific restaurant
+> * When I'm on my profile page I expect my current reservations to be displayed if I click on the reservations tab
+> * When a current reservation is displayed I expect to be able to click 'modify' to display the reservation edit modal and upon submitting, the reservation will be updated
 
 ## Delete Reservation
 #### As a logged in user:
-* I want to be able to delete a reservation for a specific restaurant
-  * When I'm on my profile page:
-    * I expect my current reservations to be displayed if I click on the reservations tab
-    * When a current reservation is displayed:
-      * I expect to be able to click delete to display the reservation edit modal
-      * Upon submitting, the reservation will be deleted
+> * I want to be able to delete a reservation for a specific restaurant
+> * When I'm on my profile page I expect my current reservations to be displayed if I click on the 'reservations' tab
+> * When a current reservation is displayed I expect to be able to click 'delete' to display the reservation edit modal and upon submitting, the reservation will be deleted
+
+
+
+# Ratings & Reviews
+## Create a rating and review
+#### As a logged in user:
+> * I want to be able to leave a rating with a review of a restaurant that I have had a reservation at
+
+#### As an unregistered user:
+> * I expect to be prompted to sign in if I would like to leave a review for a restaurant
+
+## Read ratings and reviews
+#### As a logged in user:
+> * I want to be able to see my previous reviews and which restaurant they belong to
+> * I expect to see all the other reviews for the restaurant I am also leaving a review on
+
+#### As an unregistered user:
+> * I want to be able to see all the reviews of a restaurant
+
+## Update ratings and reviews
+#### As a logged in user:
+> * I expect there to be an edit button attached to any review that belongs to me
+> * I expect to be taken to a form that pre-populates previous review I left, but does not allow me to edit it, but add an update if I have revisited the restaurant.
+> * I want to be able to change my rating of the restaurant.
+
+## Delete ratings and reviews
+#### As a logged in user:
+> * I expect there to be a delete button to remove the review I have left.
+> * I expect my previous review to be removed and replaced with a 'redacted' review box.
+
