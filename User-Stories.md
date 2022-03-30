@@ -98,7 +98,8 @@ As a logged out user:
   * When I'm on my profile page:
     * I expect my current reservations to be displayed if I click on the reservations tab
     * When a current reservation is displayed:
-      * I expect to be able to click modify to display the reservation edit modal. Upon submitting, the reservation will be updated
+      * I expect to be able to click modify to display the reservation edit modal
+      * Upon submitting, the reservation will be updated
 
 ## Delete Reservation
 #### As a loggeed in user:
@@ -106,4 +107,5 @@ As a logged out user:
   * When I'm on my profile page:
     * I expect my current reservations to be displayed if I click on the reservations tab
     * When a current reservation is displayed:
-      * I expect to be able to click delete to display the reservation edit modal. Upon submitting, the reservation will be updated
+      * I expect to be able to click delete to display the reservation edit modal
+      * Upon submitting, the reservation will be deleted
