@@ -73,3 +73,37 @@ As a logged out user:
 ## Delete a restaurant listing
 #### When I am logged in as a user:
 > * I want to be able to delete my restaurant listings
+
+# Reservations
+
+## Create Reservation
+#### As a logged in user:
+* I want to be able to create a reservation for a specific restaurant
+  * When I click on an avaiable time slot:
+    * I expect the reservation form modal to appear
+   * When the create reservation modal is displayed:
+    * I expect to be able to be able to fill out the necessary form data and click submit to create the reservation
+
+## View Reservations
+#### As a logged in or logged out user:
+* I want to be able to view open reservation time slots for a specific restaurant
+  * When I am on the home page or discover/explore page:
+    * I expect to see the nearest 3 available time slots for a specific restaurant
+  * When I am on a specific restaurant's page:
+    * I expect to see all available time slots for a specific restaurant
+
+## Update Reservation
+#### As a loggeed in user:
+* I want to be able to update a reservation for a specific restaurant
+  * When I'm on my profile page:
+    * I expect my current reservations to be displayed if I click on the reservations tab
+    * When a current reservation is displayed:
+      * I expect to be able to click modify to display the reservation edit modal. Upon submitting, the reservation will be updated
+
+## Delete Reservation
+#### As a loggeed in user:
+* I want to be able to delete a reservation for a specific restaurant
+  * When I'm on my profile page:
+    * I expect my current reservations to be displayed if I click on the reservations tab
+    * When a current reservation is displayed:
+      * I expect to be able to click delete to display the reservation edit modal. Upon submitting, the reservation will be updated
