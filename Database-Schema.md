@@ -24,7 +24,7 @@
 | name           | varchar(255)  | not null              |
 | price_rating   | integer       | not null              |
 | img_url        | varchar(2048) | not null              |
-| menu_url       | varchar(2048) | not null              |
+| menu_url       | varchar(2048) |                       |
 | max_capacity   | integer       | not null              |
 | hour_open      | time          | not null              |
 | hour_closed    | time          | not null              |
