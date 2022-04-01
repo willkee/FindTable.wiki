@@ -1,6 +1,6 @@
 [Database Schema](https://dbdiagram.io/d/6243865abed61838732107ce)
 
-![Database Schema](https://github.com/willkee/FindTable/blob/main/app/static/images/database-schema-version6.png)
+![Database Schema](https://github.com/willkee/FindTable/blob/main/app/static/images/database-schema-version7.png)
 
 ## users
 
