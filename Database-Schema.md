@@ -1,6 +1,6 @@
 [Database Schema](https://dbdiagram.io/d/6243865abed61838732107ce)
 
-![Database Schema](https://github.com/willkee/FindTable/blob/main/app/static/images/database-schema-version7.png)
+![Database Schema](https://github.com/willkee/FindTable/blob/main/app/static/images/database-schema-version8.png)
 
 ## users
 
@@ -22,6 +22,7 @@
 | id             | integer       | not null, primary key |
 | name           | varchar(255)  | not null              |
 | price_rating   | integer       | not null              |
+| description    | text.         |                       |
 | img_url        | varchar(2048) | not null              |
 | phone_number   | varchar(10)   | not null              |
 | website        | varchar(2048) |                       |
