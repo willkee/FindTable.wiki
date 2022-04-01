@@ -10,7 +10,6 @@
 | first_name      | varchar(50)   | not null              |
 | last_name       | varchar(50)   | not null              |
 | email           | varchar(255)  | not null, unique      |
-| age             | integer       | not null              |
 | hashed_password | binary string | not null              |
 | business_owner  | boolean       | default: False        |
 | created_at      | timestamp     | not null              |
@@ -24,10 +23,6 @@
 | name           | varchar(255)  | not null              |
 | price_rating   | integer       | not null              |
 | img_url        | varchar(2048) | not null              |
-| menu_url       | varchar(2048) |                       |
-| max_capacity   | integer       | not null              |
-| hour_open      | time          | not null              |
-| hour_closed    | time          | not null              |
 | phone_number   | varchar(10)   | not null              |
 | website        | varchar(2048) |                       |
 | street_address | varchar(255)  | not null              |
