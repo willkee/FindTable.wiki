@@ -22,7 +22,7 @@
 | id             | integer       | not null, primary key |
 | name           | varchar(255)  | not null              |
 | price_rating   | integer       | not null              |
-| description    | text.         |                       |
+| description    | text          |                       |
 | img_url        | varchar(2048) | not null              |
 | phone_number   | varchar(10)   | not null              |
 | website        | varchar(2048) |                       |
