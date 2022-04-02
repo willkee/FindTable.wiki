@@ -1,5 +1,7 @@
 # Welcome to the FindTable wiki!
 
+FindTable's mission statement is simple: Discover fire food!
+
 FindTable is based on OpenTable specifically centered on the New York City metropolitan area. This will include the five boroughs of Manhattan, Brooklyn, Queens, The Bronx, and Staten Island. Users will be able to add a restaurant (minus the verification process), see all available restaurants, and update and delete the listing if the logged-in user is the owner of the listing. Users will also be able to make new reservations, or see, edit and delete existing reservations. Users may also leave a rating and review on an existing restaurant and add a restaurant to their favorites list.
 
 ## [MVP Feature List](https://github.com/willkee/FindTable/wiki/MVP-Feature-List)
