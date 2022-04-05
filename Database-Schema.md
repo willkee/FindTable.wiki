@@ -40,8 +40,7 @@
 | user_id       | integer   | not null, foreign key |
 | restaurant_id | integer   | not null, foreign key |
 | people        | integer   | not null              |
-| date          | date      | not null              |
-| time          | time      | not null              |
+| date_time     | datetime  | not null              |
 | created_at    | timestamp | not null              |
 | updated_at    | timestamp | not null              |
 
@@ -67,11 +66,8 @@
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
-| id            | integer   | not null, primary key |
 | user_id       | integer   | not null, foreign key |
 | restaurant_id | integer   | not null, foreign key |
-| created_at    | timestamp | not null              |
-| updated_at    | timestamp | not null              |
 
 * user_id references users table
 * restaurant_id references restaurants table
