@@ -1,6 +1,6 @@
 [Database Schema](https://dbdiagram.io/d/6243865abed61838732107ce)
 
-![Database Schema](https://github.com/willkee/FindTable/blob/main/react-app/public/images/db-schema.png)
+![Database Schema](https://github.com/willkee/FindTable/blob/main/react-app/public/images/db-schema-updated.png)
 
 ## users
 
