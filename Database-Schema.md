@@ -49,15 +49,16 @@
 
 ## reviews
 
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| id            | integer   | not null, primary key |
-| user_id       | integer   | not null, foreign key |
-| restaurant_id | integer   | not null, foreign key |
-| stars         | integer   | not null              |
-| review        | text      | not null              |
-| created_at    | timestamp | not null              |
-| updated_at    | timestamp | not null              |
+| column name   | data type     | details               |
+|---------------|---------------|-----------------------|
+| id            | integer       | not null, primary key |
+| user_id       | integer       | not null, foreign key |
+| restaurant_id | integer       | not null, foreign key |
+| img_url       | varchar(2048) | not null              |
+| stars         | integer       | not null              |
+| review        | text          | not null              |
+| created_at    | timestamp     | not null              |
+| updated_at    | timestamp     | not null              |
 
 * user_id references users table
 * restaurant_id references restaurants table
