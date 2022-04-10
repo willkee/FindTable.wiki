@@ -30,9 +30,3 @@
 * A logged in user may add a restaurant to their list of favorites
 * A logged in user may view a list of their favorite restaurants
 * A logged in user may choose to remove a restaurant from their favorite list
-
-## 6. BONUS: Discover / Explore
-* Any user may explore different restaurants by neighborhood, cuisine, or restaurant services
-
-## 7. BONUS: Reward Points for Bookings / Usage of Site
-* A user may accumulate reward points for making a booking and using the website
